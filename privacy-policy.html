@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<!--
+    GİZLİLİK POLİTİKASI — Pixel Livescore Widget
+
+    Bu belge uygulamanın GERÇEK davranışına göre yazıldı, şablondan kopyalanmadı.
+    Kaynak kodda doğrulananlar: analitik yok, reklam yok, çökme raporu yok, cihaz
+    kimliği okunmuyor, hesap yok. Kalıcı veri yalnızca SharedPreferences'ta.
+    Dışarı çıkan tek trafik skor sağlayıcılarına (FotMob, Sofascore), yazı tipi için
+    Google Play Hizmetleri'ne ve satın almalar için Google Play Faturalandırma'ya.
+
+    KODU DEĞİŞTİRİRKEN BURAYI DA GÜNCELLE. Yeni bir SDK, analitik ya da sunucu
+    eklenirse bu metin yanlış hâle gelir — ve Play'e yanlış beyan vermek uygulamanın
+    kaldırılma sebebidir.
+-->
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Gizlilik Politikası — Pixel Livescore Widget</title>
+<style>
+  :root { color-scheme: light dark; }
+  body {
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+    max-width: 720px; margin: 0 auto; padding: 32px 20px 80px;
+    line-height: 1.65; color: #1c1b1f; background: #fffbff;
+  }
+  @media (prefers-color-scheme: dark) {
+    body { color: #e6e1e5; background: #141218; }
+    h1, h2 { color: #fff; }
+    code { background: #2b2930; }
+    hr { border-color: #49454f; }
+  }
+  h1 { font-size: 1.9rem; margin-bottom: 4px; }
+  h2 { font-size: 1.2rem; margin-top: 36px; }
+  .meta { color: #79747e; font-size: 0.9rem; margin-top: 0; }
+  code { background: #f0ecf4; padding: 1px 5px; border-radius: 4px; font-size: 0.9em; }
+  hr { margin: 56px 0; border: none; border-top: 1px solid #cac4d0; }
+  ul { padding-left: 22px; }
+  li { margin: 6px 0; }
+  .lang { font-size: 0.9rem; margin-bottom: 28px; }
+</style>
+</head>
+<body>
+
+<p class="lang"><strong>Türkçe</strong> · <a href="#english">English</a></p>
+
+<h1>Gizlilik Politikası</h1>
+<p class="meta">Pixel Livescore Widget · Yürürlük tarihi: 20 Ağustos 2026</p>
+
+<h2>Kısaca</h2>
+<p>
+  Bu uygulama sizden hiçbir kişisel veri toplamıyor. Hesap açmanız istenmiyor,
+  kimliğiniz sorulmuyor, davranışınız izlenmiyor. Uygulamada analitik, reklam ağı
+  ve çökme raporlama aracı bulunmuyor.
+</p>
+
+<h2>Cihazınızda saklananlar</h2>
+<p>
+  Uygulama yalnızca kendi çalışması için gereken ayarları cihazınızda tutar:
+</p>
+<ul>
+  <li>Widget'larınızda hangi lig veya takımı seçtiğiniz</li>
+  <li>Tema, dil ve bildirim tercihleriniz</li>
+  <li>En son görülen maç skorları (internet yokken widget'ın boş kalmaması için)</li>
+  <li>Pro satın almanızın olup olmadığı bilgisi</li>
+</ul>
+<p>
+  Bunların hiçbiri cihazınızdan dışarı gönderilmiyor. Uygulamayı kaldırdığınızda
+  hepsi silinir.
+</p>
+
+<h2>İnternet bağlantıları</h2>
+<p>
+  Skorları göstermek için verileri <strong>FotMob</strong> ve <strong>Sofascore</strong>
+  servislerinden çekiyoruz. Bu istekler sırasında, herhangi bir web sitesini ziyaret
+  ettiğinizde olduğu gibi, bu servisler IP adresinizi ve isteğin teknik bilgilerini
+  görebilir. Bu servislere kimliğinize dair bir bilgi göndermiyoruz. Kendi
+  sunucumuz yok; veriler doğrudan cihazınızla bu servisler arasında akıyor.
+</p>
+<p>
+  Uygulamanın yazı tipi Google Play Hizmetleri üzerinden indiriliyor. Uygulama
+  içindeki GitHub, X ve Instagram bağlantıları yalnızca siz dokunduğunuzda açılır.
+</p>
+
+<h2>Satın almalar</h2>
+<p>
+  Pro satın alma ve bağışlar Google Play Faturalandırma ile yürütülüyor. Ödeme
+  bilgilerinizi biz görmüyoruz, saklamıyoruz ve işlemiyoruz — bunların tamamı
+  Google tarafından yönetiliyor ve
+  <a href="https://policies.google.com/privacy">Google Gizlilik Politikası</a>'na tabi.
+  Bize ulaşan tek bilgi, satın almanın tamamlanıp tamamlanmadığı.
+</p>
+
+<h2>İzinler</h2>
+<ul>
+  <li><strong>İnternet</strong> — skorları çekmek için.</li>
+  <li><strong>Bildirimler</strong> — yalnızca siz "Bildirimde göster" anahtarını
+      açarsanız kullanılır. Widget'ınızın aynısını bildirim panelinde gösterir.</li>
+  <li><strong>Cihaz açılışı</strong> — telefon yeniden başladığında widget'ın
+      güncellenmeye devam etmesi için.</li>
+</ul>
+<p>
+  Konum, kişiler, kamera, mikrofon, dosyalar ve takvim gibi izinler istenmiyor.
+</p>
+
+<h2>Çocuklar</h2>
+<p>
+  Uygulama hiçbir kullanıcıdan kişisel veri toplamadığı için çocuklardan da veri
+  toplamıyor.
+</p>
+
+<h2>Verilerin paylaşımı</h2>
+<p>
+  Toplanan bir veri olmadığı için satılan, paylaşılan veya üçüncü taraflara
+  aktarılan bir veri de yok.
+</p>
+
+<h2>Değişiklikler</h2>
+<p>
+  Bu politika güncellenirse yürürlük tarihi değiştirilir. Uygulamanın veri
+  davranışını etkileyen bir değişiklik olursa metin buna göre yenilenir.
+</p>
+
+<h2>İletişim</h2>
+<p>
+  Sorularınız için: <a href="mailto:bilgehan.bilg@gmail.com">bilgehan.bilg@gmail.com</a>
+</p>
+
+<hr>
+
+<p class="lang" id="english"><a href="#">Türkçe</a> · <strong>English</strong></p>
+
+<h1>Privacy Policy</h1>
+<p class="meta">Pixel Livescore Widget · Effective: 20 August 2026</p>
+
+<h2>In short</h2>
+<p>
+  This app collects no personal data from you. There is no account, you are never
+  asked to identify yourself, and your behaviour is not tracked. The app contains no
+  analytics, no advertising network and no crash reporting tool.
+</p>
+
+<h2>Stored on your device</h2>
+<p>The app keeps only what it needs to work, and it keeps it on your device:</p>
+<ul>
+  <li>Which league or team each widget is set to</li>
+  <li>Your theme, language and notification preferences</li>
+  <li>The last seen match scores, so the widget isn't empty when you're offline</li>
+  <li>Whether you have purchased Pro</li>
+</ul>
+<p>
+  None of this leaves your device. Uninstalling the app deletes all of it.
+</p>
+
+<h2>Network connections</h2>
+<p>
+  To show scores, the app fetches data from <strong>FotMob</strong> and
+  <strong>Sofascore</strong>. During those requests these services can see your IP
+  address and the technical details of the request, exactly as when you visit any
+  website. We send them nothing that identifies you. We operate no server of our own;
+  the data flows directly between your device and those services.
+</p>
+<p>
+  The app's typeface is downloaded through Google Play Services. The GitHub, X and
+  Instagram links inside the app open only when you tap them.
+</p>
+
+<h2>Purchases</h2>
+<p>
+  Pro purchases and donations are handled by Google Play Billing. We never see,
+  store or process your payment details — all of that is handled by Google and
+  governed by the <a href="https://policies.google.com/privacy">Google Privacy Policy</a>.
+  The only thing that reaches us is whether a purchase completed.
+</p>
+
+<h2>Permissions</h2>
+<ul>
+  <li><strong>Internet</strong> — to fetch scores.</li>
+  <li><strong>Notifications</strong> — used only if you turn on "Show as
+      notification". It mirrors your widget in the notification shade.</li>
+  <li><strong>Boot completed</strong> — so widgets keep updating after a restart.</li>
+</ul>
+<p>
+  The app does not request location, contacts, camera, microphone, files or calendar.
+</p>
+
+<h2>Children</h2>
+<p>
+  Because the app collects no personal data from anyone, it collects none from
+  children either.
+</p>
+
+<h2>Data sharing</h2>
+<p>
+  Since no data is collected, none is sold, shared or transferred to third parties.
+</p>
+
+<h2>Changes</h2>
+<p>
+  If this policy is updated, the effective date will change. Any change to how the
+  app handles data will be reflected here.
+</p>
+
+<h2>Contact</h2>
+<p>
+  Questions: <a href="mailto:bilgehan.bilg@gmail.com">bilgehan.bilg@gmail.com</a>
+</p>
+
+</body>
+</html>
